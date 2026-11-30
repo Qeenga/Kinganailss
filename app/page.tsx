@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { ArrowUpRight, Check, Star } from 'lucide-react';
+import { GiftVoucherBanner } from '@/components/gift-voucher-banner';
 import { Button } from '@/components/ui/button';
 import { bookingUrl, googleReviewsUrl } from '@/lib/site';
 
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main>
+      <GiftVoucherBanner />
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-copy">
           <p className="eyebrow"><span /> Professzionális körömstúdió · Debrecen</p>
