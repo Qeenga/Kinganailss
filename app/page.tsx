@@ -6,9 +6,9 @@ import { Button } from '@/components/ui/button';
 import { bookingUrl, googleReviewsUrl } from '@/lib/site';
 
 const reviews = [
-  { text: '„Remek szakember, precíz.”' },
-  { text: '„Mindig olyan körmökkel távozok, amivel nagyon elégedett vagyok!”' },
-  { text: '„A körmeim mindig gyönyörűek és tartósak.”' },
+  { name: 'Erika Nagy', text: '„Remek szakember, precíz.”' },
+  { name: 'Csenge', text: '„Mindig olyan körmökkel távozok, amivel nagyon elégedett vagyok!”' },
+  { name: 'Várközi Alexandra', text: '„A körmeim mindig gyönyörűek és tartósak.”' },
 ];
 
 export const metadata: Metadata = {
@@ -97,10 +97,10 @@ export default function Home() {
         </div>
         <div className="review-grid">
           {reviews.map((review) => (
-            <article className="review-card" key={review.text}>
+            <article className="review-card" key={review.name}>
               <span className="review-stars" aria-hidden="true">★★★★★</span>
               <blockquote>{review.text}</blockquote>
-              <footer><small>Google-vélemény</small></footer>
+              <footer>{review.name}<small>Google-vélemény</small></footer>
             </article>
           ))}
         </div>
