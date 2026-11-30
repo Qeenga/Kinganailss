@@ -8,6 +8,7 @@ import { bookingUrl } from '@/lib/site';
 
 const navItems = [
   ['Főoldal', '/'],
+  ['Ajándékutalvány', '/ajandekutalvany'],
   ['Szolgáltatások', '/szolgaltatasok'],
   ['Munkáim', '/munkaim'],
   ['Blog', '/blog'],
@@ -42,7 +43,7 @@ export function SiteHeader() {
       </a>
 
       <nav className="desktop-nav" aria-label="Fő navigáció">
-        {navItems.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
+        {navItems.map(([label, href]) => <a key={href} href={href} className={href === '/ajandekutalvany' ? 'gift-nav-link' : undefined}>{label}</a>)}
       </nav>
 
       <div className="header-actions">
@@ -93,7 +94,7 @@ export function SiteHeader() {
             </div>
             <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobil navigáció">
               {navItems.map(([label, href], index) => (
-                <a key={href} href={href}>
+                <a key={href} href={href} className={href === '/ajandekutalvany' ? 'gift-nav-link' : undefined}>
                   <span>0{index + 1}</span>{label}
                 </a>
               ))}

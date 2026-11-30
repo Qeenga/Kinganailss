@@ -19,10 +19,10 @@ export default function Home() {
   return (
     <main>
       <GiftVoucherBanner />
-      <section className="hero" aria-labelledby="hero-title">
+      <section id="a-studio" className="hero studio-hero-secondary" aria-labelledby="hero-title">
         <div className="hero-copy">
           <p className="eyebrow"><span /> Professzionális körömstúdió · Debrecen</p>
-          <h1 id="hero-title">A részletekben<br />rejlik a <em>szépség.</em></h1>
+          <h2 id="hero-title">A részletekben<br />rejlik a <em>szépség.</em></h2>
           <p className="hero-intro">
             Precíz, elegáns körmök nyugodt környezetben. Hét év tapasztalat,
             gondos előkészítés és kompromisszumok nélküli higiénia.
@@ -41,7 +41,6 @@ export default function Home() {
               src="/images/kinga-hero.jpg"
               alt="Kovács Kinga, a Kinga Nails Art debreceni körömstúdió szakembere"
               fill
-              priority
               sizes="(max-width: 900px) 100vw, 52vw"
               style={{ objectPosition: '42% center' }}
             />
